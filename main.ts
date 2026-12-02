@@ -1,3 +1,4 @@
+// Morning light rests softly on the quiet room.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const recipe = `Seriously Upgraded Fried Rice (serves 2)
